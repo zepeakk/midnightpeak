@@ -121,9 +121,21 @@
       { id: 'oct-11-1800', date: '2026-10-11', day: '일', time: '18:00', visitor: '박슬기', man: '김태형', woman: '박혜민', p1: '김솔', p2: '정우림', p3: '박영훈', p4: '김준', pianist: '임지은', event: '막공' },
     ];
 
-    // FINAL 시즌 (2027년 1월 5일 ~ 1월 31일) 스케줄 예시 데이터
+    // FINAL 시즌 (2027년 1월 6일 ~ 1월 30일) 스케줄 데이터
     const FINAL_SCHEDULES = [
-      { id: 'jan-05-2000', date: '2027-01-05', day: '화', time: '20:00', visitor: '박슬기', man: '미정', woman: '미정', p1: '미정', p2: '미정', p3: '미정', p4: '미정', pianist: '미정', event: '첫공' },
+      { id: 'jan-06-2000', date: '2027-01-06', day: '수', time: '20:00', visitor: '박슬기', man: '김도하', woman: '서채이', p1: '김솔', p2: '김소진', p3: '박영훈', p4: '신은규', pianist: '임지은', event: '첫공' },
+      { id: 'jan-07-2000', date: '2027-01-07', day: '목', time: '20:00', visitor: '박슬기', man: '박유덕', woman: '홍륜희', p1: '양정현', p2: '김소진', p3: '강현동', p4: '김준', pianist: '조재철', event: null },
+      { id: 'jan-10-1400', date: '2027-01-10', day: '일', time: '14:00', visitor: '박슬기', man: '김태형', woman: '박혜민', p1: '김솔', p2: '정우림', p3: '박영훈', p4: '김준', pianist: '조재철', event: null },
+      { id: 'jan-14-2000', date: '2027-01-14', day: '목', time: '20:00', visitor: '박슬기', man: '박유덕', woman: '홍륜희', p1: '김솔', p2: '김소진', p3: '박영훈', p4: '신은규', pianist: '임지은', event: null },
+      { id: 'jan-16-1500', date: '2027-01-16', day: '토', time: '15:00', visitor: '박슬기', man: '김도하', woman: '서채이', p1: '양정현', p2: '김소진', p3: '박영훈', p4: '신은규', pianist: '임지은', event: null },
+      { id: 'jan-17-1800', date: '2027-01-17', day: '일', time: '18:00', visitor: '박슬기', man: '김태형', woman: '박혜민', p1: '김솔', p2: '정우림', p3: '강현동', p4: '김준', pianist: '김동빈', event: null },
+      { id: 'jan-20-1600', date: '2027-01-20', day: '수', time: '16:00', visitor: '박슬기', man: '김태형', woman: '박혜민', p1: '양정현', p2: '김소진', p3: '박영훈', p4: '신은규', pianist: '김동빈', event: null },
+      { id: 'jan-20-2000', date: '2027-01-20', day: '수', time: '20:00', visitor: '박슬기', man: '김태형', woman: '서채이', p1: '양정현', p2: '김소진', p3: '박영훈', p4: '신은규', pianist: '김동빈', event: null },
+      { id: 'jan-23-1500', date: '2027-01-23', day: '토', time: '15:00', visitor: '박슬기', man: '김도하', woman: '박혜민', p1: '김솔', p2: '김소진', p3: '강현동', p4: '신은규', pianist: '임지은', event: null },
+      { id: 'jan-24-1400', date: '2027-01-24', day: '일', time: '14:00', visitor: '박슬기', man: '김태형', woman: '박혜민', p1: '양정현', p2: '정우림', p3: '박영훈', p4: '김준', pianist: '김동빈', event: null },
+      { id: 'jan-27-1600', date: '2027-01-27', day: '수', time: '16:00', visitor: '박슬기', man: '박유덕', woman: '홍륜희', p1: '김솔', p2: '김소진', p3: '강현동', p4: '신은규', pianist: '조재철', event: null },
+      { id: 'jan-27-2000', date: '2027-01-27', day: '수', time: '20:00', visitor: '박슬기', man: '김태형', woman: '박혜민', p1: '김솔', p2: '김소진', p3: '강현동', p4: '신은규', pianist: '조재철', event: null },
+      { id: 'jan-30-1900', date: '2027-01-30', day: '토', time: '19:00', visitor: '박슬기', man: '박유덕', woman: '홍륜희', p1: '김솔', p2: '정우림', p3: '강현동', p4: '신은규', pianist: '임지은', event: '막공' },
     ];
 
     const CHOICE_CAST_DATA = {
@@ -164,25 +176,35 @@
     const FINAL_CAST_DATA = {
       visitor: { name: '박슬기', role: '비지터', images: ['sk1.png', 'sk2.png'] },
       man: [
-        { name: '미정', role: '맨', image: '' },
+        { name: '김도하', role: '맨', image: 'man5.png' },
+        { name: '김태형', role: '맨', image: 'man1.png' },
+        { name: '박유덕', role: '맨', image: 'man4.png' },
       ],
       woman: [
-        { name: '미정', role: '우먼', image: '' },
+        { name: '박혜민', role: '우먼', image: 'woman1.png' },
+        { name: '서채이', role: '우먼', image: 'woman2.png' },
+        { name: '홍륜희', role: '우먼', image: 'woman4.png' },
       ],
       player1: [
-        { name: '미정', role: '플레이어1', image: '' },
+        { name: '김솔', role: '플레이어1', image: 'p1.png' },
+        { name: '양정현', role: '플레이어1', image: 'p2.png' },
       ],
       player2: [
-        { name: '미정', role: '플레이어2', image: '' },
+        { name: '김소진', role: '플레이어2', image: 'p13.png' },
+        { name: '정우림', role: '플레이어2', image: 'p4.png' },
       ],
       player3: [
-        { name: '미정', role: '플레이어3', image: '' },
+        { name: '강현동', role: '플레이어3', image: 'p5.png' },
+        { name: '박영훈', role: '플레이어3', image: 'p6.png' },
       ],
       player4: [
-        { name: '미정', role: '플레이어4', image: '' },
+        { name: '김준', role: '플레이어4', image: 'p7.png' },
+        { name: '신은규', role: '플레이어4', image: 'p8.png' },
       ],
       pianist: [
-        { name: '미정', role: '피아니스트', image: '' },
+        { name: '김동빈', role: '피아니스트', image: 'p12.png' },
+        { name: '임지은', role: '피아니스트', image: 'p9.png' },
+        { name: '조재철', role: '피아니스트', image: 'p11.png' },
       ],
     };
 
@@ -255,20 +277,64 @@
       }))
     ];
 
+    const CHOICE_SEAT_LAYOUT = [
+      { row: 2, startNum: 1, total: 17, tlStart: 5, tlEnd: 13 },
+      { row: 3, startNum: 1, total: 18, tlStart: 5, tlEnd: 14 },
+      { row: 4, startNum: 1, total: 17, tlStart: 5, tlEnd: 13 },
+      { row: 5, startNum: 1, total: 18, tlStart: 5, tlEnd: 14 },
+      { row: 6, startNum: 1, total: 17, tlStart: 5, tlEnd: 14 },
+      { row: 7, startNum: 1, total: 18, tlStart: 4, tlEnd: 15 },
+      { row: 8, startNum: 1, total: 17, tlStart: 0, tlEnd: -1 },
+      { row: 9, startNum: 2, total: 16, tlStart: 0, tlEnd: -1 },
+      { row: 10, startNum: 1, total: 15, tlStart: 0, tlEnd: -1 },
+      { row: 11, startNum: 1, total: 15, tlStart: 0, tlEnd: -1 },
+      { row: 12, startNum: 1, total: 13, tlStart: 0, tlEnd: -1 },
+      { row: 13, startNum: 1, total: 12, tlStart: 0, tlEnd: -1 },
+      { row: 14, startNum: 1, total: 10, tlStart: 0, tlEnd: -1 },
+    ];
+
+    const FINAL_SEAT_LAYOUT = [
+      { row: 2, startNum: 1, total: 17, tlStart: 10, tlEnd: 17 },
+      { row: 3, startNum: 1, total: 18, tlStart: 10, tlEnd: 18 },
+      { row: 4, startNum: 1, total: 17, tlStart: 10, tlEnd: 17 },
+      { row: 5, startNum: 1, total: 18, tlStart: 10, tlEnd: 18 },
+      { row: 6, startNum: 1, total: 17, tlStart: 10, tlEnd: 17 },
+      { row: 7, startNum: 1, total: 18, tlStart: 10, tlEnd: 18 },
+      { row: 8, startNum: 1, total: 17, tlStart: 10, tlEnd: 17 },
+      { row: 9, startNum: 1, total: 17, tlStart: 10, tlEnd: 17 },
+      { row: 10, startNum: 1, total: 15, tlStart: 8, tlEnd: 15 },
+      { row: 11, startNum: 1, total: 10, tlStart: 6, tlEnd: 10 },
+      { row: 12, startNum: 1, total: 10, tlStart: 6, tlEnd: 10 },
+      { row: 13, startNum: 1, total: 10, tlStart: 6, tlEnd: 10 },
+      { row: 14, startNum: 1, total: 9, tlStart: 5, tlEnd: 9 },
+    ];
+
     const SEASON_DATA = {
       CHOICE: {
         title: 'THE CHOICE',
         period: '2026.08.11. ~ 2026.10.11',
         schedules: CHOICE_SCHEDULES,
         castData: CHOICE_CAST_DATA,
-        pairPhotos: CHOICE_PAIR_PHOTOS
+        pairPhotos: CHOICE_PAIR_PHOTOS,
+        seatLayout: CHOICE_SEAT_LAYOUT,
+        defaultVendor: '놀티켓',
+        vendors: [
+          { name: '놀티켓', url: 'https://nol.yanolja.com/ticket/products/26010167', colorClass: 'text-cyan-400' },
+          { name: '티켓링크', url: 'https://www.ticketlink.co.kr/product/64370', colorClass: 'text-blue-400' }
+        ]
       },
       FINAL: {
         title: 'THE FINAL',
         period: '2027.01.05. ~ 2027.01.31',
         schedules: FINAL_SCHEDULES,
         castData: FINAL_CAST_DATA,
-        pairPhotos: FINAL_PAIR_PHOTOS
+        pairPhotos: FINAL_PAIR_PHOTOS,
+        seatLayout: FINAL_SEAT_LAYOUT,
+        defaultVendor: '예스24',
+        vendors: [
+          { name: '예스24 (예정)', url: null, colorClass: 'text-cyan-400' },
+          { name: '티켓링크', url: 'https://m.ticketlink.co.kr/product/67426', colorClass: 'text-blue-400' }
+        ]
       }
     };
 
@@ -287,22 +353,6 @@
       { name: '타임 세일 50%', amount: 35000 },
       { name: '복지 할인 50%', amount: 35000 },
       { name: '직접 입력', amount: 0, isCustom: true },
-    ];
-
-    const SEAT_LAYOUT = [
-      { row: 2, startNum: 1, total: 17, tlStart: 5, tlEnd: 13 },
-      { row: 3, startNum: 1, total: 18, tlStart: 5, tlEnd: 14 },
-      { row: 4, startNum: 1, total: 17, tlStart: 5, tlEnd: 13 },
-      { row: 5, startNum: 1, total: 18, tlStart: 5, tlEnd: 14 },
-      { row: 6, startNum: 1, total: 17, tlStart: 5, tlEnd: 14 },
-      { row: 7, startNum: 1, total: 18, tlStart: 4, tlEnd: 15 },
-      { row: 8, startNum: 1, total: 17, tlStart: 0, tlEnd: -1 },
-      { row: 9, startNum: 2, total: 16, tlStart: 0, tlEnd: -1 },
-      { row: 10, startNum: 1, total: 15, tlStart: 0, tlEnd: -1 },
-      { row: 11, startNum: 1, total: 15, tlStart: 0, tlEnd: -1 },
-      { row: 12, startNum: 1, total: 13, tlStart: 0, tlEnd: -1 },
-      { row: 13, startNum: 1, total: 12, tlStart: 0, tlEnd: -1 },
-      { row: 14, startNum: 1, total: 10, tlStart: 0, tlEnd: -1 },
     ];
 
     function ActorCard({ actor, isMain = false, userCount = 0, totalScheduleCount = 0, compact = false, mini = false, size = 'normal', showText = true }) {
@@ -539,10 +589,11 @@
         localStorage.setItem('midnightRecords', JSON.stringify(savedRecords));
       }, [savedRecords]);
 
-      // 시즌 변경 시 선택 스케줄 초기화
+      // 시즌 변경 시 선택 스케줄 및 좌석 초기화
       const handleSeasonChange = (seasonKey) => {
         setCurrentSeason(seasonKey);
         setSelectedSchedule(null);
+        setSelectedSeat(null);
       };
 
       const FEE = 2000;
@@ -759,14 +810,23 @@
             <div className="flex justify-between items-center">
               <h2 className="text-xs font-bold flex items-center gap-1 text-cyan-400"><MapPin className="w-3.5 h-3.5"/> 2. 좌석 배치도</h2>
               <div className="flex gap-2 text-[8px]">
-                <a href="https://nol.yanolja.com/ticket/products/26010167" target="_blank" rel="noreferrer" className="flex items-center gap-0.5 text-cyan-400 font-bold hover:underline">놀티켓 <ExternalLink className="w-2.5 h-2.5"/></a>
-                <a href="https://www.ticketlink.co.kr/product/64370" target="_blank" rel="noreferrer" className="flex items-center gap-0.5 text-blue-400 font-bold hover:underline">티켓링크 <ExternalLink className="w-2.5 h-2.5"/></a>
+                {activeSeasonConfig.vendors.map((v) =>
+                  v.url ? (
+                    <a key={v.name} href={v.url} target="_blank" rel="noreferrer" className={`flex items-center gap-0.5 ${v.colorClass} font-bold hover:underline`}>
+                      {v.name} <ExternalLink className="w-2.5 h-2.5"/>
+                    </a>
+                  ) : (
+                    <span key={v.name} className={`flex items-center gap-0.5 ${v.colorClass} font-bold`}>
+                      {v.name}
+                    </span>
+                  )
+                )}
               </div>
             </div>
             <div className="flex justify-around items-center bg-slate-950/80 p-1.5 rounded-lg border border-slate-800 text-[8px]"><span className="flex items-center gap-1"><span className="w-2.5 h-2.5 rounded-[1px] bg-emerald-500 inline-block"></span> 1회</span><span className="flex items-center gap-1"><span className="w-2.5 h-2.5 rounded-[1px] bg-orange-500 inline-block"></span> 2회</span><span className="flex items-center gap-1"><span className="w-2.5 h-2.5 rounded-[1px] bg-purple-500 inline-block"></span> 3회+</span></div>
             <div className="w-full bg-cyan-900/30 border border-cyan-500/30 text-cyan-300 text-center py-0.5 rounded text-[8px] font-bold tracking-widest">S T A G E</div>
             <div className="space-y-0.5 py-1 overflow-x-auto text-center no-scrollbar">
-              {SEAT_LAYOUT.map((rowInfo) => (
+              {activeSeasonConfig.seatLayout.map((rowInfo) => (
                 <div key={rowInfo.row} className="flex justify-center items-center text-[8px]">
                   <span className="w-3 text-right pr-1 text-slate-500 font-bold flex-shrink-0 select-none">{rowInfo.row}</span>
                   <div className="flex gap-0.5">
@@ -778,7 +838,7 @@
                       if (visitCount === 1) colorClass = 'bg-emerald-500 text-slate-950 font-bold';
                       else if (visitCount === 2) colorClass = 'bg-orange-500 text-white font-bold';
                       else if (visitCount >= 3) colorClass = 'bg-purple-500 text-white font-bold';
-                      return <button key={num} onClick={() => handleSeatClick(rowInfo.row, num, isTicketLink ? '티켓링크' : '놀티켓')} className={`w-3.5 h-3.5 rounded-[1px] flex items-center justify-center font-semibold transition active:scale-95 ${isSelected ? 'ring-2 ring-amber-300 z-10 scale-110' : ''} ${colorClass}`}>{num}</button>;
+                      return <button key={num} onClick={() => handleSeatClick(rowInfo.row, num, isTicketLink ? '티켓링크' : activeSeasonConfig.defaultVendor)} className={`w-3.5 h-3.5 rounded-[1px] flex items-center justify-center font-semibold transition active:scale-95 ${isSelected ? 'ring-2 ring-amber-300 z-10 scale-110' : ''} ${colorClass}`}>{num}</button>;
                     })}
                   </div>
                   <span className="w-3 text-left pl-1 text-slate-500 font-bold flex-shrink-0 select-none">{rowInfo.row}</span>
@@ -1053,7 +1113,7 @@
                   <div className="space-y-1.5">
                     <div className="w-full bg-cyan-900/40 text-cyan-300 text-center py-0.5 rounded text-[9px] font-bold tracking-widest">S T A G E</div>
                     <div className="space-y-[1.5px]">
-                      {SEAT_LAYOUT.map((rowInfo) => (
+                      {activeSeasonConfig.seatLayout.map((rowInfo) => (
                         <div key={rowInfo.row} className="flex justify-center items-center text-[7px]">
                           <span className="w-3 text-right pr-1 text-slate-500 font-bold select-none">{rowInfo.row}</span>
                           <div className="flex gap-[1.5px]">
